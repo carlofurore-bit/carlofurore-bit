@@ -15,7 +15,7 @@ Mechanical engineering M.S. candidate at Politecnico di Milano. I study structur
 | [PageDotCom](https://github.com/carlofurore-bit/pagedotcom) | A visual website editor packaged as a Windows desktop application with Tauri. | ![Stars](https://img.shields.io/github/stars/carlofurore-bit/pagedotcom?style=flat) |
 | [Pyxel Suite](https://github.com/carlofurore-bit/pyxel-suite) | A browser toolkit for preparing graphics for GB Studio. | ![Stars](https://img.shields.io/github/stars/carlofurore-bit/pyxel-suite?style=flat) |
 | [Bridge and canopy dynamics](https://github.com/carlofurore-bit/structural-dynamics) | Two structural dynamics studies by Samuele Micotti, Lorenzo Mangili and Carlo David Furore at Politecnico di Milano. | ![Stars](https://img.shields.io/github/stars/carlofurore-bit/structural-dynamics?style=flat) |
-| [Structural topology optimization](https://github.com/carlofurore-bit/truss-topology-optimization) | Three MATLAB studies covering planar trusses, a motorcycle frame, and continuum topology optimization. | ![Stars](https://img.shields.io/github/stars/carlofurore-bit/truss-topology-optimization?style=flat) |
+| [Structural topology optimization](https://github.com/carlofurore-bit/truss-topology-optimization) | MATLAB solvers and output previews for planar trusses, a motorcycle frame, and continuum topology optimization. | ![Stars](https://img.shields.io/github/stars/carlofurore-bit/truss-topology-optimization?style=flat) |
 
 ## Other software projects
 
